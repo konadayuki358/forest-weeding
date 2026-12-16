@@ -1,0 +1,31 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#233a2b"><title>森de草抜き</title><meta name="description" content="森の庭で、なぞって草を抜き、花を咲かせる。"><link rel="stylesheet" href="./style.css"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg"></head>
+<body><main id="shell"><section id="garden" aria-label="庭"><canvas id="scene" width="360" height="640" aria-label="森の庭。上のプランターの草を指でなぞって抜く" tabindex="0"></canvas>
+<div class="festival-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="dance-light" aria-hidden="true"><i></i><i></i></div>
+<div class="festival-dancer" aria-hidden="true">
+ <svg viewBox="180 0 216 342" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <defs><clipPath id="dance-pot"><path d="M194 141V83l15-25 34-15 12-29 22-14h45l23 29-14 20 27 3 26 18 3 30-26 16 4 49-9 33-16 12-16 60-17 8-45 1-14-12-16-57-12-19-1-29 4-20Z"/></clipPath></defs>
+  <ellipse cx="286" cy="321" rx="80" ry="15" fill="#42272a" opacity=".34"/>
+  <g class="dancer-hop">
+   <g class="root-leg root-left"><path d="m267 255-4 33-18 17-23 1-6 9 30 2 29-20 11-37Z" fill="#503020" stroke="#3a2320" stroke-width="5"/><path d="m269 273-4 19-18 16-22 5" fill="none" stroke="#bf8250" stroke-width="6"/></g>
+   <g class="root-leg root-right"><path d="m291 257 8 24 6 23 27 4 8 10-43-2-14-22-9-34Z" fill="#69442b" stroke="#3a2320" stroke-width="5"/><path d="m290 271 8 23 7 12 25 6" fill="none" stroke="#d59559" stroke-width="6"/></g>
+   <image href="./bench.webp" width="1112" height="781" clip-path="url(#dance-pot)"/>
+  </g>
+ </svg>
+</div>
+<img class="log-dancer" src="./firewood.webp" alt="" aria-hidden="true">
+<div class="festival-finale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<p id="festivalBadge"></p>
+<div class="gold-sparks" aria-hidden="true">
+ <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+</div><div class="intro"><h1>森de草抜き</h1><p id="hint">草をなぞって抜こう</p></div><button id="soundToggle" type="button" aria-pressed="false" aria-label="効果音">音 OFF</button><span id="announcement" class="sr" aria-live="polite"></span></section>
+<section id="book" aria-label="図鑑" hidden><header><h2>図鑑</h2><p>森の庭で出会った草と花</p></header><div class="counts"><div>抜いた雑草の数 <strong id="grassCount">0</strong></div><div>咲かせた花の数 <strong id="flowerCount">0</strong></div></div><div class="switch"><button type="button" data-kind="weeds" aria-pressed="true">雑草</button><button type="button" data-kind="flowers" aria-pressed="false">花</button></div><p id="bookHint" class="book-hint" hidden>花をタップで拡大。未発見の花も見られます。</p><ul id="entries"></ul></section>
+<nav aria-label="画面切替"><button type="button" id="tabGarden" aria-pressed="true">庭</button><button type="button" id="tabBook" aria-pressed="false">図鑑</button></nav></main>
+<dialog id="flowerDetail" aria-labelledby="flowerDetailName" aria-describedby="flowerDetailStatus">
+ <div class="flower-detail-inner">
+  <h2 id="flowerDetailName"></h2>
+  <canvas id="flowerDetailArt" width="96" height="104" aria-hidden="true"></canvas>
+  <p id="flowerDetailStatus"></p>
+  <form method="dialog"><button type="submit" autofocus>閉じる</button></form>
+ </div>
+</dialog><script type="module" src="./game.mjs"></script><script src="./register-sw.js" defer></script></body></html>
